@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_modern_four_poster_bed",
+    "oikos:oak_modern_four_poster_bed",
+    "oikos:ebony_modern_four_poster_bed",
+    "oikos:walnut_gothic_four_poster_bed",
+    "oikos:oak_gothic_four_poster_bed",
+    "oikos:ebony_gothic_four_poster_bed",
+    "oikos:walnut_georgian_four_poster_bed",
+    "oikos:oak_georgian_four_poster_bed",
+    "oikos:ebony_georgian_four_poster_bed"
+  ]
+}

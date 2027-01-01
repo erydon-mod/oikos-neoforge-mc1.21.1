@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/oak_wine_rack",
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        155,
+        0
+      ],
+      "translation": [
+        -1.1,
+        -0.8,
+        0
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    }
+  }
+}

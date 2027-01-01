@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:georgian_wall_sconce",
+    "oikos:gothic_wall_sconce",
+    "oikos:modern_wall_sconce"
+  ]
+}

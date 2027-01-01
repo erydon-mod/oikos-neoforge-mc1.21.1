@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_panel_door",
+    "oikos:ebony_gothic_panel_door",
+    "oikos:ebony_modern_panel_door",
+    "oikos:oak_georgian_panel_door",
+    "oikos:oak_gothic_panel_door",
+    "oikos:oak_modern_panel_door",
+    "oikos:walnut_georgian_panel_door",
+    "oikos:walnut_gothic_panel_door",
+    "oikos:walnut_modern_panel_door"
+  ]
+}

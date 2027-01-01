@@ -1,0 +1,271 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#wood"
+  },
+  "elements": [
+    {
+      "from": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to": [
+        16.0,
+        16.0,
+        4.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#wood",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to": [
+        16.0,
+        0.75,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        7.75,
+        0.0
+      ],
+      "to": [
+        16.0,
+        8.25,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        15.25,
+        0.0
+      ],
+      "to": [
+        16.0,
+        16.0,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        0.25,
+        3.5
+      ],
+      "to": [
+        16.0,
+        15.75,
+        3.875
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        15.25,
+        0.0,
+        0.0
+      ],
+      "to": [
+        16.0,
+        16.0,
+        4.0
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood",
+          "cullface": "east",
+          "tintindex": 1
+        }
+      }
+    },
+    {
+      "from": [
+        15.25,
+        0.75,
+        0.0
+      ],
+      "to": [
+        16.0,
+        7.75,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north",
+          "tintindex": 1
+        },
+        "south": {
+          "texture": "#wood",
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#wood",
+          "tintindex": 1
+        }
+      }
+    },
+    {
+      "from": [
+        15.25,
+        8.25,
+        0.0
+      ],
+      "to": [
+        16.0,
+        15.25,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north",
+          "tintindex": 1
+        },
+        "south": {
+          "texture": "#wood",
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#wood",
+          "tintindex": 1
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to": [
+        0.75,
+        16.0,
+        4.0
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood",
+          "cullface": "west",
+          "tintindex": 2
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        0.75,
+        0.0
+      ],
+      "to": [
+        0.75,
+        7.75,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north",
+          "tintindex": 2
+        },
+        "south": {
+          "texture": "#wood",
+          "tintindex": 2
+        },
+        "east": {
+          "texture": "#wood",
+          "tintindex": 2
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        8.25,
+        0.0
+      ],
+      "to": [
+        0.75,
+        15.25,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood",
+          "cullface": "north",
+          "tintindex": 2
+        },
+        "south": {
+          "texture": "#wood",
+          "tintindex": 2
+        },
+        "east": {
+          "texture": "#wood",
+          "tintindex": 2
+        }
+      }
+    }
+  ]
+}

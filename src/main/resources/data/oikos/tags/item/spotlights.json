@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:black_spotlight",
+    "oikos:brass_spotlight",
+    "oikos:silver_spotlight",
+    "oikos:white_spotlight"
+  ]
+}

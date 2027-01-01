@@ -1,0 +1,92 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "b11": "oikos:block/alum_tawed/11",
+    "b22": "oikos:block/alum_tawed/22",
+    "particle": "oikos:block/alum_tawed/11"
+  },
+  "elements": [
+    {
+      "from": [
+        15.25,
+        8.25,
+        2.25
+      ],
+      "to": [
+        16.0,
+        12.75,
+        6.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#b11",
+          "uv": [
+            12.75,
+            0.0,
+            13.5,
+            4.5
+          ]
+        },
+        "up": {
+          "texture": "#b11",
+          "uv": [
+            12.0,
+            8.0,
+            12.75,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#b11",
+          "uv": [
+            4.0,
+            8.0,
+            8.0,
+            12.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        15.25,
+        0.75,
+        1.0
+      ],
+      "to": [
+        16.0,
+        7.5,
+        6.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#b22",
+          "uv": [
+            12.75,
+            0.0,
+            13.5,
+            6.75
+          ]
+        },
+        "up": {
+          "texture": "#b22",
+          "uv": [
+            12.0,
+            8.0,
+            12.75,
+            13.25
+          ]
+        },
+        "west": {
+          "texture": "#b22",
+          "uv": [
+            4.0,
+            8.0,
+            9.25,
+            14.75
+          ]
+        }
+      }
+    }
+  ]
+}

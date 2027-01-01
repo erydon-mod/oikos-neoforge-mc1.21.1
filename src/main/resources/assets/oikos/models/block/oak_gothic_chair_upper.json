@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/gothic_chair_upper",
+  "textures": {
+    "wood": "oikos:block/oak/0"
+  }
+}

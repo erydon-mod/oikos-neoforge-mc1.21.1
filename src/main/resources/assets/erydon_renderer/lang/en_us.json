@@ -1,0 +1,11 @@
+{
+  "erydon_renderer.title": "ERYDON needs a Forgified Fabric API renderer",
+  "erydon_renderer.impact": "These details may be missing or simplified — %s.",
+  "erydon_renderer.sodium": "Use Sodium with Fabric Rendering API support for 1.21.1, or remove Sodium and its add-ons to use Indigo. Restart Minecraft.",
+  "erydon_renderer.fabric": "Restore Forgified Fabric API 0.116.15 for 1.21.1, enable Indigo and disable conflicting renderers. Restart Minecraft.",
+  "erydon_renderer.erydon": "stonework, columns, cornices and glazing",
+  "erydon_renderer.themelios": "inlays and connected stone",
+  "erydon_renderer.daedalon": "sculptures and lanterns",
+  "erydon_renderer.oikos": "wood grain, joins, glass and hidden doors",
+  "erydon_renderer.botanikos": "lawns and hedges"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "oikos:block/white_spotlight"
+    },
+    "lit=true": {
+      "model": "oikos:block/white_spotlight_lit"
+    }
+  }
+}

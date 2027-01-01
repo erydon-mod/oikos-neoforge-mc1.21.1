@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_modern_panelling",
+    "oikos:oak_modern_panelling",
+    "oikos:ebony_modern_panelling",
+    "oikos:walnut_gothic_panelling",
+    "oikos:oak_gothic_panelling",
+    "oikos:ebony_gothic_panelling",
+    "oikos:walnut_georgian_panelling",
+    "oikos:oak_georgian_panelling",
+    "oikos:ebony_georgian_panelling"
+  ]
+}

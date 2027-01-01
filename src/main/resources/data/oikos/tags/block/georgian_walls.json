@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_wall",
+    "oikos:oak_georgian_wall",
+    "oikos:walnut_georgian_wall"
+  ]
+}

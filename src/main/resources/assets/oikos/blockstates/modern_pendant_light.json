@@ -1,0 +1,132 @@
+{
+  "variants": {
+    "facing=north,lit=false,part=single": {
+      "model": "oikos:block/modern_pendant_light",
+      "y": 0
+    },
+    "facing=east,lit=false,part=single": {
+      "model": "oikos:block/modern_pendant_light",
+      "y": 90
+    },
+    "facing=south,lit=false,part=single": {
+      "model": "oikos:block/modern_pendant_light",
+      "y": 180
+    },
+    "facing=west,lit=false,part=single": {
+      "model": "oikos:block/modern_pendant_light",
+      "y": 270
+    },
+    "facing=north,lit=true,part=single": {
+      "model": "oikos:block/modern_pendant_light_lit",
+      "y": 0
+    },
+    "facing=east,lit=true,part=single": {
+      "model": "oikos:block/modern_pendant_light_lit",
+      "y": 90
+    },
+    "facing=south,lit=true,part=single": {
+      "model": "oikos:block/modern_pendant_light_lit",
+      "y": 180
+    },
+    "facing=west,lit=true,part=single": {
+      "model": "oikos:block/modern_pendant_light_lit",
+      "y": 270
+    },
+    "facing=north,lit=false,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 0
+    },
+    "facing=east,lit=false,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 90
+    },
+    "facing=south,lit=false,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 180
+    },
+    "facing=west,lit=false,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 270
+    },
+    "facing=north,lit=true,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 0
+    },
+    "facing=east,lit=true,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 90
+    },
+    "facing=south,lit=true,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 180
+    },
+    "facing=west,lit=true,part=top": {
+      "model": "oikos:block/modern_pendant_light_top",
+      "y": 270
+    },
+    "facing=north,lit=false,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 0
+    },
+    "facing=east,lit=false,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 90
+    },
+    "facing=south,lit=false,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 180
+    },
+    "facing=west,lit=false,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 270
+    },
+    "facing=north,lit=true,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 0
+    },
+    "facing=east,lit=true,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 90
+    },
+    "facing=south,lit=true,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 180
+    },
+    "facing=west,lit=true,part=rod": {
+      "model": "oikos:block/modern_pendant_light_rod",
+      "y": 270
+    },
+    "facing=north,lit=false,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom",
+      "y": 0
+    },
+    "facing=east,lit=false,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom",
+      "y": 90
+    },
+    "facing=south,lit=false,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom",
+      "y": 180
+    },
+    "facing=west,lit=false,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom",
+      "y": 270
+    },
+    "facing=north,lit=true,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom_lit",
+      "y": 0
+    },
+    "facing=east,lit=true,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom_lit",
+      "y": 90
+    },
+    "facing=south,lit=true,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom_lit",
+      "y": 180
+    },
+    "facing=west,lit=true,part=bottom": {
+      "model": "oikos:block/modern_pendant_light_bottom_lit",
+      "y": 270
+    }
+  }
+}

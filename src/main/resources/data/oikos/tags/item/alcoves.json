@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_alcove",
+    "oikos:ebony_gothic_alcove",
+    "oikos:ebony_modern_alcove",
+    "oikos:oak_georgian_alcove",
+    "oikos:oak_gothic_alcove",
+    "oikos:oak_modern_alcove",
+    "oikos:walnut_georgian_alcove",
+    "oikos:walnut_gothic_alcove",
+    "oikos:walnut_modern_alcove"
+  ]
+}

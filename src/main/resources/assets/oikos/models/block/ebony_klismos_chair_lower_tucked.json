@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/klismos_chair_lower_tucked",
+  "textures": {
+    "wood": "oikos:block/ebony/0"
+  }
+}

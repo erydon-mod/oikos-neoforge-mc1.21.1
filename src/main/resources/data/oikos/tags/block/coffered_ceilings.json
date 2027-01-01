@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_modern_coffered_ceiling",
+    "oikos:oak_modern_coffered_ceiling",
+    "oikos:ebony_modern_coffered_ceiling",
+    "oikos:walnut_gothic_coffered_ceiling",
+    "oikos:oak_gothic_coffered_ceiling",
+    "oikos:ebony_gothic_coffered_ceiling",
+    "oikos:walnut_georgian_coffered_ceiling",
+    "oikos:oak_georgian_coffered_ceiling",
+    "oikos:ebony_georgian_coffered_ceiling"
+  ]
+}

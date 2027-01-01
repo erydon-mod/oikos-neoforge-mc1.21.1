@@ -1,0 +1,7 @@
+{
+  "parent": "oikos:block/cabinet/glazed",
+  "textures": {
+    "wood": "oikos:block/walnut/0",
+    "inlay": "oikos:block/oak/0"
+  }
+}

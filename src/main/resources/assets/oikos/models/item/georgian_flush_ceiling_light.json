@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/georgian_flush_ceiling_light",
+  "display": {
+    "gui": {
+      "rotation": [
+        -40,
+        225,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translation": [
+        0,
+        -1.75,
+        0
+      ]
+    }
+  }
+}

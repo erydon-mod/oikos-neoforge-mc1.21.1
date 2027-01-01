@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/walnut_georgian_cornice",
+  "display": {
+    "gui": {
+      "rotation": [
+        -18,
+        205,
+        0
+      ],
+      "translation": [
+        2.33,
+        -3.7,
+        0
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    }
+  }
+}

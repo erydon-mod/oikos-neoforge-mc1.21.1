@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:iron_georgian_railing",
+    "oikos:iron_gothic_railing",
+    "oikos:iron_modern_railing"
+  ]
+}

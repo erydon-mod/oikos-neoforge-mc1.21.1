@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_window_byzantine",
+    "oikos:oak_window_byzantine",
+    "oikos:ebony_window_byzantine"
+  ]
+}

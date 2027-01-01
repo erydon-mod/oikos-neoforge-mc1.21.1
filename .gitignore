@@ -1,0 +1,27 @@
+# Gradle and editor state
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Minecraft development runs
+run/
+run-dev/
+logs/
+crash-reports/
+*.log
+*.log.gz
+*.hprof
+
+# Local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

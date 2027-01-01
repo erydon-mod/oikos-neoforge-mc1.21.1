@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "oikos:block/walnut_herringbone/0"
+  }
+}

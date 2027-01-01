@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/oak_georgian_arch_layer",
+  "display": {
+    "gui": {
+      "rotation": [
+        15,
+        215,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    }
+  }
+}

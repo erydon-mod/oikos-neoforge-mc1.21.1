@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_arch",
+    "oikos:ebony_georgian_arch_layer",
+    "oikos:ebony_gothic_arch",
+    "oikos:ebony_gothic_arch_layer",
+    "oikos:ebony_modern_arch",
+    "oikos:ebony_modern_arch_layer",
+    "oikos:oak_georgian_arch",
+    "oikos:oak_georgian_arch_layer",
+    "oikos:oak_gothic_arch",
+    "oikos:oak_gothic_arch_layer",
+    "oikos:oak_modern_arch",
+    "oikos:oak_modern_arch_layer",
+    "oikos:walnut_georgian_arch",
+    "oikos:walnut_georgian_arch_layer",
+    "oikos:walnut_gothic_arch",
+    "oikos:walnut_gothic_arch_layer",
+    "oikos:walnut_modern_arch",
+    "oikos:walnut_modern_arch_layer"
+  ]
+}

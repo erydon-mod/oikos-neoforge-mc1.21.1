@@ -1,0 +1,139 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.152'
+}
+
+group = maven_group
+version = mod_version
+// Allow separate verification runs outside synchronised folders.
+def localBuild = providers.gradleProperty('oikosBuildDir').orNull
+if (localBuild != null) layout.buildDirectory.set(file(localBuild))
+
+def generation = family_compatibility_generation.toInteger()
+if (generation < 1 || !(mod_version ==~ /[0-9]+\.[0-9]+\.[0-9]+/)) {
+    throw new GradleException('Use a positive compatibility generation and a three-part mod version.')
+}
+
+base {
+    archivesName = "oikos-neoforge-mc${minecraft_version}-compat${generation}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// The disposable server uses a separate source set. GameTest fixtures stay out of the mod jar.
+sourceSets {
+    gameTest {
+        java.setSrcDirs(['src/gametest/java'])
+        resources.setSrcDirs(['src/gametest/resources'])
+    }
+}
+def tapReport = layout.buildDirectory.file('test-results/bath-tap-boundary/result.txt')
+neoForge {
+    version = neo_version
+    addModdingDependenciesTo sourceSets.gameTest
+    mods {
+        oikos {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.gameTest
+        }
+    }
+    unitTest {
+        enable()
+        testedMod = mods.oikos
+    }
+    runs {
+        client { client() }
+        server { server(); programArgument 'nogui' }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = layout.buildDirectory.dir('gametest-server')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'oikos'
+            systemProperty 'oikos.bathTapReport', tapReport.get().asFile.absolutePath
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://maven.su5ed.dev/releases/'
+        content { includeGroupByRegex 'org[.]sinytra([.].*)?' }
+    }
+
+}
+
+dependencies {
+    gameTestImplementation sourceSets.main.output
+    // NeoForge implementations of the renderer, model loading and shared event APIs.
+    implementation "org.sinytra.forgified-fabric-api:forgified-fabric-api:${ffapi_version}"
+    compileOnly("org.sinytra:forgified-fabric-loader:${ffloader_version}:full") { transitive = false }
+    compileOnly 'org.jetbrains:annotations:26.0.2'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testImplementation 'org.mockito:mockito-core:5.14.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+tasks.withType(Test).configureEach {
+    useJUnitPlatform()
+    maxHeapSize = '2g'
+    testLogging { exceptionFormat = 'full' }
+    systemProperty 'java.awt.headless', 'true'
+}
+
+tasks.named('processResources') {
+    inputs.property('modVersion', project.version.toString())
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand(version: project.version)
+    }
+}
+
+configurations.testCompileOnly.extendsFrom(configurations.compileOnly)
+
+tasks.named('jar') {
+    includeEmptyDirs = false
+    from('LICENSE', 'THIRD_PARTY_NOTICES.md')
+    from('LICENSES') { into 'LICENSES' }
+}
+
+tasks.named('runGameTestServer') {
+    dependsOn tasks.named('gameTestClasses')
+    doFirst {
+        def report = tapReport.get().asFile
+        report.parentFile.mkdirs()
+        java.nio.file.Files.deleteIfExists(report.toPath())
+    }
+}
+
+tasks.register('verifyBathTapBoundary') {
+    group = 'verification'
+    description = 'Check 256 bath tap lookups beside a genuinely unloaded chunk on a NeoForge GameTest server.'
+    dependsOn tasks.named('runGameTestServer')
+    doLast {
+        def report = tapReport.get().asFile
+        if (!report.isFile() || !(report.text ==~ /256 [0-9]+/)) {
+            throw new GradleException('Bath tap boundary GameTest did not complete.')
+        }
+    }
+}
+
+// Isolate optional NeoForge integrations from the default headless worker.
+def integrationPath = providers.gradleProperty('oikosTestMods').orNull
+if (integrationPath) {
+    def fixtures = fileTree(integrationPath) { include '*.jar' }
+    def ids = ['sodium', 'iris', 'lithium'].findAll { id ->
+        fixtures.files.any { it.name == id + '.jar' }
+    }
+    if (ids.empty || ids.contains('iris') && !ids.contains('sodium')) {
+        throw new GradleException('Supply supported NeoForge fixtures. Iris requires Sodium.')
+    }
+    dependencies { testRuntimeOnly fixtures }
+    tasks.named('test') {
+        inputs.files(fixtures)
+        systemProperty 'oikos.requiredMods', ids.join(',')
+    }
+}

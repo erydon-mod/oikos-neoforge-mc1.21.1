@@ -1,0 +1,7 @@
+{
+  "parent": "oikos:block/coffers/georgian_flush",
+  "textures": {
+    "wood": "oikos:block/walnut/0",
+    "inlay": "oikos:block/oak/0"
+  }
+}

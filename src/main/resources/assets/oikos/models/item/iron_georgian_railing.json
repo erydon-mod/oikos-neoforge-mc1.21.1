@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/iron_georgian_railing",
+  "display": {
+    "gui": {
+      "rotation": [
+        18,
+        195,
+        0
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    }
+  }
+}

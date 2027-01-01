@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/ebony_gothic_panelling",
+  "display": {
+    "gui": {
+      "rotation": [
+        15,
+        200,
+        0
+      ],
+      "translation": [
+        1.7,
+        -1.3,
+        0
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    }
+  }
+}

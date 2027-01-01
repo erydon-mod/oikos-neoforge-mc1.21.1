@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "height=full": {
+      "model": "oikos:block/oak_modern_table"
+    },
+    "height=low": {
+      "model": "oikos:block/oak_modern_table_low"
+    }
+  }
+}

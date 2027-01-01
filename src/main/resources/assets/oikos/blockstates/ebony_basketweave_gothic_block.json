@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": {
+      "model": "oikos:block/basketweave_block",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/ebony_modern_sofa",
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        215,
+        0
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

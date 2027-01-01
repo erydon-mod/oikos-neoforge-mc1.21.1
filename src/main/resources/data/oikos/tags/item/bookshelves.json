@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_leather_bookshelf",
+    "oikos:oak_leather_bookshelf",
+    "oikos:ebony_leather_bookshelf",
+    "oikos:walnut_alum_tawed_bookshelf",
+    "oikos:oak_alum_tawed_bookshelf",
+    "oikos:ebony_alum_tawed_bookshelf",
+    "oikos:walnut_leather_bookshelf_door",
+    "oikos:oak_leather_bookshelf_door",
+    "oikos:ebony_leather_bookshelf_door",
+    "oikos:walnut_alum_tawed_bookshelf_door",
+    "oikos:oak_alum_tawed_bookshelf_door",
+    "oikos:ebony_alum_tawed_bookshelf_door"
+  ]
+}

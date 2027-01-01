@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "oikos:block/walnut_herringbone/0",
+    "top": "oikos:block/walnut_herringbone/0",
+    "side": "oikos:block/walnut_herringbone/0"
+  }
+}

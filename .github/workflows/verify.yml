@@ -1,0 +1,51 @@
+name: Verify
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fetch the reviewed ERYDON authoring fixtures
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: erydon-mod/erydon
+          ref: 514988c4140f8e2cfe15178e35c56c23269ef50a
+          path: fixtures/erydon
+          persist-credentials: false
+      - name: Fetch the original Oikos artwork and catalogue
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: erydon-mod/oikos-fabric-mc1.20.1
+          ref: 5169f215998f8effb9570e7b559bf27c27a9a872
+          path: fixtures/oikos
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: Check frozen authoring routes and retained meshes
+        env:
+          ERYDON_SOURCE: ${{ github.workspace }}/fixtures/erydon
+        run: |
+          python3 -m venv "$RUNNER_TEMP/authoring"
+          source "$RUNNER_TEMP/authoring/bin/activate"
+          python -m pip install -r tools/requirements.txt
+          python -B tools/test_model_authoring.py
+          python -B tools/sofas/generate.py --check
+      - name: Check furniture, lighting, joins and hidden doors
+        run: ./gradlew --no-daemon check verifyBathTapBoundary
+      - name: Check catalogue, models, translations and data
+        env:
+          OIKOS_SOURCE: ${{ github.workspace }}/fixtures/oikos
+        run: python3 -B tools/test_port_resources.py

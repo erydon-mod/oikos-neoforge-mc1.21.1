@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="LicenseRef-Oliver-Restricted-1.0"
+
+[[mods]]
+modId="oikos"
+version="${version}"
+displayName="ERYDON Oikos"
+authors="Oliver"
+description="Architectural woodwork, furniture, lighting and hidden passages in oak, walnut and ebony for the ERYDON Collection."
+logoFile="assets/oikos/icon.png"
+displayURL="https://erydon.co.uk/"
+
+[modproperties.oikos]
+"erydon:family_compatibility_generation" = 3
+
+[[mixins]]
+config="oikos.cabinets.mixins.json"
+
+[[mixins]]
+config="oikos.doors.mixins.json"
+
+[[dependencies.oikos]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.269,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.oikos]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.oikos]]
+modId="fabric_api"
+type="required"
+versionRange="[0.116.15,)"
+ordering="AFTER"
+side="BOTH"

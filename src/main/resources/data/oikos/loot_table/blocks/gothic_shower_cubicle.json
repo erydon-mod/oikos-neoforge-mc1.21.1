@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "oikos:gothic_shower_cubicle",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "oikos:gothic_shower_cubicle",
+                  "properties": {
+                    "secondary": "false"
+                  }
+                },
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "oikos:gothic_shower_cubicle",
+                  "properties": {
+                    "extension": "true"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

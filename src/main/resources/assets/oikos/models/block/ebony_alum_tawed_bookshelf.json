@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/bookshelf",
+  "textures": {
+    "wood": "oikos:block/ebony/0"
+  }
+}

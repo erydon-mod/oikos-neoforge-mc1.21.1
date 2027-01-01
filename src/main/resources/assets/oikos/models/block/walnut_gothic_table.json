@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/gothic_table",
+  "textures": {
+    "wood": "oikos:block/walnut/0"
+  }
+}

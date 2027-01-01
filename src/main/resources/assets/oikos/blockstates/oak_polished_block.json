@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": {
+      "model": "oikos:block/oak_polished_block",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "oikos:block/brass_spotlight"
+    },
+    "lit=true": {
+      "model": "oikos:block/brass_spotlight_lit"
+    }
+  }
+}

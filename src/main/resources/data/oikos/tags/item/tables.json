@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_modern_table",
+    "oikos:oak_modern_table",
+    "oikos:ebony_modern_table",
+    "oikos:walnut_georgian_table",
+    "oikos:oak_georgian_table",
+    "oikos:ebony_georgian_table",
+    "oikos:walnut_gothic_table",
+    "oikos:oak_gothic_table",
+    "oikos:ebony_gothic_table"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=north,shape=straight": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,shape=straight": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,shape=straight": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,shape=straight": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_left",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_left",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_left",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_left",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,shape=inner_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_right",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,shape=inner_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_right",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,shape=inner_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_right",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,shape=inner_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_inner_right",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_left",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_left",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_left",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_left": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_left",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,shape=outer_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_right",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,shape=outer_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_right",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,shape=outer_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_right",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,shape=outer_right": {
+      "model": "oikos:block/walnut_polished_stairs_shallow_bottom_outer_right",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    }
+  }
+}

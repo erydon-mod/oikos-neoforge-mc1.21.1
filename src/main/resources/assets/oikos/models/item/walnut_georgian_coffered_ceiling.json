@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/walnut_georgian_coffered_ceiling",
+  "display": {
+    "gui": {
+      "rotation": [
+        -67,
+        24,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.615,
+        0.615,
+        0.615
+      ]
+    }
+  }
+}

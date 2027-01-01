@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "height=full": {
+      "model": "oikos:block/ebony_gothic_table"
+    },
+    "height=low": {
+      "model": "oikos:block/ebony_gothic_table_low"
+    }
+  }
+}

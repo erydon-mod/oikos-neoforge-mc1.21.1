@@ -1,0 +1,7 @@
+{
+  "parent": "oikos:block/cornices/georgian",
+  "textures": {
+    "wood": "oikos:block/ebony/0",
+    "inlay": "oikos:block/oak/0"
+  }
+}

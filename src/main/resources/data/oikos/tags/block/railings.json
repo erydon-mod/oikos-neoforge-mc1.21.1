@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:bronze_georgian_railing",
+    "oikos:bronze_gothic_railing",
+    "oikos:bronze_modern_railing",
+    "oikos:iron_georgian_railing",
+    "oikos:iron_gothic_railing",
+    "oikos:iron_modern_railing"
+  ]
+}

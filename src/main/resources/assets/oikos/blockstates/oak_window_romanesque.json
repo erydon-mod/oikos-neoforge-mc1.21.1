@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "oikos:block/oak_window_romanesque",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "oikos:block/oak_window_romanesque",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "oikos:block/oak_window_romanesque",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "oikos:block/oak_window_romanesque",
+      "y": 270
+    }
+  }
+}

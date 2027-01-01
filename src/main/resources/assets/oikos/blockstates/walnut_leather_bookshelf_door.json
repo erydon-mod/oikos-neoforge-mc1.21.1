@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,open=false,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 0
+    },
+    "facing=north,open=true,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 0
+    },
+    "facing=north,open=false,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 0
+    },
+    "facing=north,open=true,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 180
+    },
+    "facing=east,open=false,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 90
+    },
+    "facing=east,open=true,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 90
+    },
+    "facing=east,open=false,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 90
+    },
+    "facing=east,open=true,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 270
+    },
+    "facing=south,open=false,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 180
+    },
+    "facing=south,open=true,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 180
+    },
+    "facing=south,open=false,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 180
+    },
+    "facing=south,open=true,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 0
+    },
+    "facing=west,open=false,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 270
+    },
+    "facing=west,open=true,swing_back=false": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 270
+    },
+    "facing=west,open=false,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door",
+      "y": 270
+    },
+    "facing=west,open=true,swing_back=true": {
+      "model": "oikos:block/walnut_leather_bookshelf_door_open",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_dressing_table",
+    "oikos:ebony_gothic_dressing_table",
+    "oikos:ebony_modern_dressing_table",
+    "oikos:oak_georgian_dressing_table",
+    "oikos:oak_gothic_dressing_table",
+    "oikos:oak_modern_dressing_table",
+    "oikos:walnut_georgian_dressing_table",
+    "oikos:walnut_gothic_dressing_table",
+    "oikos:walnut_modern_dressing_table"
+  ]
+}

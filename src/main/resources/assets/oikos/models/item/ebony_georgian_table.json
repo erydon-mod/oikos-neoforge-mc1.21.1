@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/ebony_georgian_table",
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        225,
+        0
+      ],
+      "scale": [
+        0.67,
+        0.67,
+        0.67
+      ]
+    }
+  }
+}

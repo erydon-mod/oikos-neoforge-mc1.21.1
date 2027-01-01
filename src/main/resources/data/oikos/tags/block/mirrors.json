@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_mirror",
+    "oikos:ebony_gothic_mirror",
+    "oikos:ebony_modern_mirror",
+    "oikos:oak_georgian_mirror",
+    "oikos:oak_gothic_mirror",
+    "oikos:oak_modern_mirror",
+    "oikos:walnut_georgian_mirror",
+    "oikos:walnut_gothic_mirror",
+    "oikos:walnut_modern_mirror"
+  ]
+}

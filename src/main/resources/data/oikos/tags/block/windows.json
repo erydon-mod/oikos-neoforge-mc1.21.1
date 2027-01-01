@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_window_byzantine",
+    "oikos:ebony_window_french_georgian",
+    "oikos:ebony_window_gothic",
+    "oikos:ebony_window_modern",
+    "oikos:ebony_window_romanesque",
+    "oikos:oak_window_byzantine",
+    "oikos:oak_window_french_georgian",
+    "oikos:oak_window_gothic",
+    "oikos:oak_window_modern",
+    "oikos:oak_window_romanesque",
+    "oikos:walnut_window_byzantine",
+    "oikos:walnut_window_french_georgian",
+    "oikos:walnut_window_gothic",
+    "oikos:walnut_window_modern",
+    "oikos:walnut_window_romanesque"
+  ]
+}

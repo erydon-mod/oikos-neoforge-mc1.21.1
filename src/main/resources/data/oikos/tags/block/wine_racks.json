@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_wine_rack",
+    "oikos:oak_wine_rack",
+    "oikos:walnut_wine_rack"
+  ]
+}

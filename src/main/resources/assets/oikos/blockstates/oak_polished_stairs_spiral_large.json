@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "cap=false,facing=west": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large",
+      "y": 0
+    },
+    "cap=false,facing=north": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large",
+      "y": 90
+    },
+    "cap=false,facing=east": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large",
+      "y": 180
+    },
+    "cap=false,facing=south": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large",
+      "y": 270
+    },
+    "cap=true,facing=west": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large_cap",
+      "y": 0
+    },
+    "cap=true,facing=north": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large_cap",
+      "y": 90
+    },
+    "cap=true,facing=east": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large_cap",
+      "y": 180
+    },
+    "cap=true,facing=south": {
+      "model": "oikos:block/oak_polished_stairs_spiral_large_cap",
+      "y": 270
+    }
+  }
+}

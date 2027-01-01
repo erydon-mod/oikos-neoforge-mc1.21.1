@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/ebony_georgian_wall",
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ]
+    }
+  }
+}

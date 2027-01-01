@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/door_frame",
+  "textures": {
+    "wood": "oikos:block/walnut/0"
+  }
+}

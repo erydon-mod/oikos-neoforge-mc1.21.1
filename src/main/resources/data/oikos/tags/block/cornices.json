@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_modern_cornice",
+    "oikos:oak_modern_cornice",
+    "oikos:ebony_modern_cornice",
+    "oikos:walnut_gothic_cornice",
+    "oikos:oak_gothic_cornice",
+    "oikos:ebony_gothic_cornice",
+    "oikos:walnut_georgian_cornice",
+    "oikos:oak_georgian_cornice",
+    "oikos:ebony_georgian_cornice"
+  ]
+}

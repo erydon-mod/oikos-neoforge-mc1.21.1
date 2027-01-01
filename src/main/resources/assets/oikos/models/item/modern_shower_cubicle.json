@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/bathroom/ceramic_off",
+  "display": {
+    "gui": {
+      "rotation": [
+        26,
+        215,
+        0
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ]
+    }
+  }
+}

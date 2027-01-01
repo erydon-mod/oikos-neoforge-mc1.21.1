@@ -1,0 +1,5532 @@
+{
+  "schemaVersion": 1,
+  "modId": "oikos",
+  "modVersion": "1.0.69",
+  "minecraftVersion": "1.21.1",
+  "loader": "fabric",
+  "entries": [
+    {
+      "id": "oikos:basketweave_block",
+      "category": "Flooring",
+      "material": "Oak and Walnut",
+      "finish": "Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:basketweave_layer",
+      "category": "Flooring",
+      "material": "Oak and Walnut",
+      "finish": "Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:basketweave_stairs",
+      "category": "Flooring",
+      "material": "Oak and Walnut",
+      "finish": "Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:black_spotlight",
+      "category": "Modern",
+      "material": "Metal",
+      "finish": "Gloss Black",
+      "form": "Spotlight",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "ceiling spot light downlight recessed flush lamp 12cm 20 degree beam",
+        "lighting down lighter rim black"
+      ]
+    },
+    {
+      "id": "oikos:brass_spotlight",
+      "category": "Modern",
+      "material": "Brass",
+      "finish": "Polished",
+      "form": "Spotlight",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "ceiling spot light downlight recessed flush lamp 12cm 20 degree beam",
+        "lighting down lighter rim brass"
+      ]
+    },
+    {
+      "id": "oikos:bronze_georgian_railing",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Railing",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "railings balustrade banister bannister railing handrail",
+        "fence bars balcony stair rail baluster"
+      ]
+    },
+    {
+      "id": "oikos:bronze_gothic_railing",
+      "category": "Gothic",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Railing",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "railings balustrade banister bannister railing handrail",
+        "fence bars balcony stair rail baluster"
+      ]
+    },
+    {
+      "id": "oikos:bronze_modern_railing",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Railing",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "railings balustrade banister bannister railing handrail",
+        "fence bars balcony stair rail baluster"
+      ]
+    },
+    {
+      "id": "oikos:ebony_alum_tawed_bookshelf",
+      "category": "Library",
+      "material": "Ebony",
+      "finish": "Alum Tawed",
+      "form": "Bookshelf",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bookcase library shelves",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "white pale parchment"
+      ]
+    },
+    {
+      "id": "oikos:ebony_alum_tawed_bookshelf_door",
+      "category": "Library",
+      "material": "Ebony",
+      "finish": "Alum Tawed",
+      "form": "Hidden Bookshelf Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "secret hidden passage bookcase library door",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "white pale parchment"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_georgian_block",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_georgian_layer",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_georgian_stairs",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_gothic_block",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_gothic_layer",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_gothic_stairs",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_modern_block",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_modern_layer",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_basketweave_modern_stairs",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_blinds",
+      "category": "Window Treatments",
+      "material": "Ebony",
+      "finish": "Slatted",
+      "form": "Blinds",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "shutters slats window venetian shade",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_block",
+      "category": "Flooring",
+      "material": "Ebony",
+      "finish": "Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_georgian_block",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_georgian_layer",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_georgian_stairs",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_gothic_block",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_gothic_layer",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_gothic_stairs",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_layer",
+      "category": "Flooring",
+      "material": "Ebony",
+      "finish": "Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_modern_block",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_modern_layer",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_modern_stairs",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_floorboards_stairs",
+      "category": "Flooring",
+      "material": "Ebony",
+      "finish": "Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_alcove",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_arch",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_arch_layer",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_bedside_table",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_cabinet",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_chair",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_coffered_ceiling",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_cornice",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_dressing_table",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_four_poster_bed",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_mirror",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_panel_door",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_panelling",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_sofa",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "chesterfield",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_surround",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_table",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_georgian_wall",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Turned",
+      "form": "Wall",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "wall baluster balustrade gallery balusters pier coping stair rail",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_glazed_cabinet",
+      "category": "Cabinetry",
+      "material": "Ebony",
+      "finish": "Glazed",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "glass vitrine"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_alcove",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_arch",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_arch_layer",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_bedside_table",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_cabinet",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_chair",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_coffered_ceiling",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_cornice",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_dressing_table",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_four_poster_bed",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_mirror",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_panel_door",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_panelling",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_sofa",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_surround",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Carved",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_gothic_table",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_block",
+      "category": "Flooring",
+      "material": "Ebony",
+      "finish": "Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_georgian_block",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_georgian_layer",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_georgian_stairs",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_gothic_block",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_gothic_layer",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_gothic_stairs",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_layer",
+      "category": "Flooring",
+      "material": "Ebony",
+      "finish": "Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_modern_block",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_modern_layer",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_modern_stairs",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_herringbone_stairs",
+      "category": "Flooring",
+      "material": "Ebony",
+      "finish": "Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_klismos_chair",
+      "category": "Greek",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "classical"
+      ]
+    },
+    {
+      "id": "oikos:ebony_leather_bookshelf",
+      "category": "Library",
+      "material": "Ebony",
+      "finish": "Leather",
+      "form": "Bookshelf",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bookcase library shelves",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_leather_bookshelf_door",
+      "category": "Library",
+      "material": "Ebony",
+      "finish": "Leather",
+      "form": "Hidden Bookshelf Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "secret hidden passage bookcase library door",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_alcove",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_arch",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_arch_layer",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_bedside_table",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_cabinet",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_coffered_ceiling",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_cornice",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_dressing_table",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_four_poster_bed",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_mirror",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_panel_door",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_panelling",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_sofa",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_surround",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_modern_table",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_block",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_georgian_block",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_georgian_layer",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_georgian_stairs",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_gothic_block",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_gothic_layer",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_gothic_stairs",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_layer",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_layer_vertical",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Vertical Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "wall expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_modern_block",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_modern_layer",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_modern_stairs",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_slice_vertical",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Vertical Slice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "corner filler expandable",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_stairs",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_stairs_shallow_bottom",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Shallow Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "stair steps shallow lower",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_stairs_shallow_top",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Shallow Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "stair steps shallow upper",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_polished_stairs_spiral_large",
+      "category": "Joinery",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Spiral Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "spiral stairs staircase winding stairwell steps helical large",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_shell_chair",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Bentwood",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "eames plywood"
+      ]
+    },
+    {
+      "id": "oikos:ebony_thronos_chair",
+      "category": "Greek",
+      "material": "Ebony",
+      "finish": "Gilt",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "macassar ebony dark black striped",
+        "throne classical meander gold"
+      ]
+    },
+    {
+      "id": "oikos:ebony_window_byzantine",
+      "category": "Byzantine",
+      "material": "Ebony",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "byzantine window sun fan fanlight arch bronze casement glass sill two way mirror",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_window_french_georgian",
+      "category": "Georgian",
+      "material": "Ebony",
+      "finish": "Glazed",
+      "form": "French Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "window French Georgian fanlight sash casement glass sill two way mirror",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_window_gothic",
+      "category": "Gothic",
+      "material": "Ebony",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "window pointed lancet tracery leaded light glass casement sill two way mirror",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_window_modern",
+      "category": "Modern",
+      "material": "Ebony",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "modern window vertical casement glass sill two way mirror",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_window_romanesque",
+      "category": "Romanesque",
+      "material": "Ebony",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "romanesque window round arch casement glass sill two way mirror",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:ebony_wine_rack",
+      "category": "Cellar",
+      "material": "Ebony",
+      "finish": "Polished",
+      "form": "Wine Rack",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cellar bottles vintner rack winerack",
+        "glazed glass bronze hinged doors angled presentation shelf light strip switch",
+        "wood timber",
+        "macassar ebony dark black striped"
+      ]
+    },
+    {
+      "id": "oikos:georgian_bath",
+      "category": "Georgian",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Bath",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bathtub tub bath taps faucet",
+        "bathroom suite white ceramic bronze fittings water",
+        "roll top solid bronze"
+      ]
+    },
+    {
+      "id": "oikos:georgian_bidet",
+      "category": "Georgian",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Bidet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bidet wash basin tap",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:georgian_desk_lamp",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Desk Lamp",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light study reading office",
+        "lighting lamp small large",
+        "brass"
+      ]
+    },
+    {
+      "id": "oikos:georgian_flush_ceiling_light",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Alabaster",
+      "form": "Flush Ceiling Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "flushmount overhead lamp",
+        "lighting lamp small large",
+        "selenephos"
+      ]
+    },
+    {
+      "id": "oikos:georgian_light_switch",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Light Switch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "controller circuit link blinds bronze name plaque gang"
+      ]
+    },
+    {
+      "id": "oikos:georgian_pendant_light",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Alabaster",
+      "form": "Pendant Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "hanging ceiling lamp",
+        "lighting lamp small large",
+        "suspension pendant chain",
+        "selenephos"
+      ]
+    },
+    {
+      "id": "oikos:georgian_picture_light",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Picture Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "art gallery painting wall spotlight",
+        "lighting lamp small large"
+      ]
+    },
+    {
+      "id": "oikos:georgian_shower_cubicle",
+      "category": "Georgian",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Shower Cubicle",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "shower cubicle spray rain head glass enclosure tray",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:georgian_sink",
+      "category": "Georgian",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Sink",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "small sink large sink basin washbasin hand wash pedestal countertop taps",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:georgian_table_lamp",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Silk",
+      "form": "Table Lamp",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light bedside shade",
+        "lighting lamp small large",
+        "brass",
+        "selenephos alabaster",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:georgian_toilet",
+      "category": "Georgian",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Toilet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "toilet wc lavatory loo flush bowl seat lid",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:georgian_wall_sconce",
+      "category": "Georgian",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Wall Sconce",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light wall lamp",
+        "lighting lamp small large",
+        "brass",
+        "bracket wall mounted"
+      ]
+    },
+    {
+      "id": "oikos:gothic_bath",
+      "category": "Gothic",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Bath",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bathtub tub bath taps faucet",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:gothic_bidet",
+      "category": "Gothic",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Bidet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bidet wash basin tap",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:gothic_desk_lamp",
+      "category": "Gothic",
+      "material": "Bronze",
+      "finish": "Candle",
+      "form": "Desk Lamp",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light study reading office",
+        "lighting lamp small large",
+        "brass",
+        "candleholder candelabra taper wick flame",
+        "grand seven candle candlestick"
+      ]
+    },
+    {
+      "id": "oikos:gothic_light_switch",
+      "category": "Gothic",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Light Switch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "controller circuit link blinds bronze name plaque gang"
+      ]
+    },
+    {
+      "id": "oikos:gothic_pendant_light",
+      "category": "Gothic",
+      "material": "Bronze",
+      "finish": "Candle",
+      "form": "Pendant Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "hanging ceiling lamp",
+        "lighting lamp small large",
+        "suspension pendant chain",
+        "candleholder candelabra taper wick flame",
+        "wheel chandelier"
+      ]
+    },
+    {
+      "id": "oikos:gothic_shower_cubicle",
+      "category": "Gothic",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Shower Cubicle",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "shower cubicle spray rain head glass enclosure tray",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:gothic_sink",
+      "category": "Gothic",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Sink",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "small sink large sink basin washbasin hand wash pedestal countertop taps",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:gothic_table_lamp",
+      "category": "Gothic",
+      "material": "Bronze",
+      "finish": "Silk",
+      "form": "Table Lamp",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light bedside shade",
+        "lighting lamp small large",
+        "brass",
+        "warm grey",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:gothic_toilet",
+      "category": "Gothic",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Toilet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "toilet wc lavatory loo flush bowl seat lid",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:gothic_wall_sconce",
+      "category": "Gothic",
+      "material": "Bronze",
+      "finish": "Candle",
+      "form": "Wall Sconce",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light wall lamp",
+        "lighting lamp small large",
+        "brass",
+        "bracket wall mounted",
+        "candleholder candelabra taper wick flame"
+      ]
+    },
+    {
+      "id": "oikos:iron_georgian_railing",
+      "category": "Georgian",
+      "material": "Iron",
+      "finish": "Forged",
+      "form": "Railing",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "railings balustrade banister bannister railing handrail",
+        "fence bars balcony stair rail baluster",
+        "wrought forged blacksmith"
+      ]
+    },
+    {
+      "id": "oikos:iron_gothic_railing",
+      "category": "Gothic",
+      "material": "Iron",
+      "finish": "Forged",
+      "form": "Railing",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "railings balustrade banister bannister railing handrail",
+        "fence bars balcony stair rail baluster",
+        "wrought forged blacksmith"
+      ]
+    },
+    {
+      "id": "oikos:iron_modern_railing",
+      "category": "Modern",
+      "material": "Iron",
+      "finish": "Forged",
+      "form": "Railing",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "railings balustrade banister bannister railing handrail",
+        "fence bars balcony stair rail baluster",
+        "wrought forged blacksmith"
+      ]
+    },
+    {
+      "id": "oikos:modern_bath",
+      "category": "Modern",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Bath",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bathtub tub bath taps faucet",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:modern_bidet",
+      "category": "Modern",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Bidet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bidet wash basin tap",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:modern_desk_lamp",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Desk Lamp",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light study reading office",
+        "lighting lamp small large",
+        "brass"
+      ]
+    },
+    {
+      "id": "oikos:modern_flush_ceiling_light",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Flush Ceiling Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "flushmount overhead lamp",
+        "lighting lamp small large"
+      ]
+    },
+    {
+      "id": "oikos:modern_light_switch",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Light Switch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "controller circuit link blinds bronze name plaque gang"
+      ]
+    },
+    {
+      "id": "oikos:modern_pendant_light",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Pendant Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "hanging ceiling lamp",
+        "lighting lamp small large",
+        "suspension pendant chain"
+      ]
+    },
+    {
+      "id": "oikos:modern_picture_light",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Picture Light",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "art gallery painting wall spotlight",
+        "lighting lamp small large"
+      ]
+    },
+    {
+      "id": "oikos:modern_shower_cubicle",
+      "category": "Modern",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Shower Cubicle",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "shower cubicle spray rain head glass enclosure tray",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:modern_sink",
+      "category": "Modern",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Sink",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "small sink large sink basin washbasin hand wash pedestal countertop taps",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:modern_table_lamp",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Silk",
+      "form": "Table Lamp",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light bedside shade",
+        "lighting lamp small large",
+        "brass",
+        "square round",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:modern_toilet",
+      "category": "Modern",
+      "material": "Ceramic",
+      "finish": "White",
+      "form": "Toilet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "toilet wc lavatory loo flush bowl seat lid",
+        "bathroom suite white ceramic bronze fittings water"
+      ]
+    },
+    {
+      "id": "oikos:modern_wall_sconce",
+      "category": "Modern",
+      "material": "Bronze",
+      "finish": "Polished",
+      "form": "Wall Sconce",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "light wall lamp",
+        "lighting lamp small large",
+        "brass",
+        "bracket wall mounted"
+      ]
+    },
+    {
+      "id": "oikos:oak_alum_tawed_bookshelf",
+      "category": "Library",
+      "material": "Oak",
+      "finish": "Alum Tawed",
+      "form": "Bookshelf",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bookcase library shelves",
+        "wood timber",
+        "white pale parchment"
+      ]
+    },
+    {
+      "id": "oikos:oak_alum_tawed_bookshelf_door",
+      "category": "Library",
+      "material": "Oak",
+      "finish": "Alum Tawed",
+      "form": "Hidden Bookshelf Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "secret hidden passage bookcase library door",
+        "wood timber",
+        "white pale parchment"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_georgian_block",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_georgian_layer",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_georgian_stairs",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_gothic_block",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_gothic_layer",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_gothic_stairs",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_modern_block",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_modern_layer",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_basketweave_modern_stairs",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_blinds",
+      "category": "Window Treatments",
+      "material": "Oak",
+      "finish": "Slatted",
+      "form": "Blinds",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "shutters slats window venetian shade",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_block",
+      "category": "Flooring",
+      "material": "Oak",
+      "finish": "Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_georgian_block",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_georgian_layer",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_georgian_stairs",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_gothic_block",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_gothic_layer",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_gothic_stairs",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_layer",
+      "category": "Flooring",
+      "material": "Oak",
+      "finish": "Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_modern_block",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_modern_layer",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_modern_stairs",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_floorboards_stairs",
+      "category": "Flooring",
+      "material": "Oak",
+      "finish": "Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_alcove",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_arch",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_arch_layer",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_bedside_table",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_cabinet",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_chair",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_coffered_ceiling",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_cornice",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_dressing_table",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_four_poster_bed",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_mirror",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_panel_door",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_panelling",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_sofa",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "chesterfield",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_surround",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_table",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_georgian_wall",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Turned",
+      "form": "Wall",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "wall baluster balustrade gallery balusters pier coping stair rail",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_glazed_cabinet",
+      "category": "Cabinetry",
+      "material": "Oak",
+      "finish": "Glazed",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber",
+        "glass vitrine"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_alcove",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_arch",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_arch_layer",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_bedside_table",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_cabinet",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_chair",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_coffered_ceiling",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_cornice",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_dressing_table",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_four_poster_bed",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_mirror",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_panel_door",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_panelling",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_sofa",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_surround",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Carved",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_gothic_table",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_block",
+      "category": "Flooring",
+      "material": "Oak",
+      "finish": "Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_georgian_block",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_georgian_layer",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_georgian_stairs",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_gothic_block",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_gothic_layer",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_gothic_stairs",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_layer",
+      "category": "Flooring",
+      "material": "Oak",
+      "finish": "Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_modern_block",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_modern_layer",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_modern_stairs",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_herringbone_stairs",
+      "category": "Flooring",
+      "material": "Oak",
+      "finish": "Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_klismos_chair",
+      "category": "Greek",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "classical"
+      ]
+    },
+    {
+      "id": "oikos:oak_leather_bookshelf",
+      "category": "Library",
+      "material": "Oak",
+      "finish": "Leather",
+      "form": "Bookshelf",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bookcase library shelves",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_leather_bookshelf_door",
+      "category": "Library",
+      "material": "Oak",
+      "finish": "Leather",
+      "form": "Hidden Bookshelf Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "secret hidden passage bookcase library door",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_alcove",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_arch",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_arch_layer",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_bedside_table",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_cabinet",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_coffered_ceiling",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_cornice",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_dressing_table",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_four_poster_bed",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_mirror",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_panel_door",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_panelling",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_sofa",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_surround",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_modern_table",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_block",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_georgian_block",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_georgian_layer",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_georgian_stairs",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_gothic_block",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_gothic_layer",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_gothic_stairs",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_layer",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_layer_vertical",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Vertical Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "wall expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_modern_block",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_modern_layer",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_modern_stairs",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_slice_vertical",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Vertical Slice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "corner filler expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_stairs",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_stairs_shallow_bottom",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Shallow Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "stair steps shallow lower",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_stairs_shallow_top",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Shallow Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "stair steps shallow upper",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_polished_stairs_spiral_large",
+      "category": "Joinery",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Spiral Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "spiral stairs staircase winding stairwell steps helical large",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_shell_chair",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Bentwood",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "eames plywood"
+      ]
+    },
+    {
+      "id": "oikos:oak_thronos_chair",
+      "category": "Greek",
+      "material": "Oak",
+      "finish": "Gilt",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "throne classical meander gold"
+      ]
+    },
+    {
+      "id": "oikos:oak_window_byzantine",
+      "category": "Byzantine",
+      "material": "Oak",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "byzantine window sun fan fanlight arch bronze casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_window_french_georgian",
+      "category": "Georgian",
+      "material": "Oak",
+      "finish": "Glazed",
+      "form": "French Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "window French Georgian fanlight sash casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_window_gothic",
+      "category": "Gothic",
+      "material": "Oak",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "window pointed lancet tracery leaded light glass casement sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_window_modern",
+      "category": "Modern",
+      "material": "Oak",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "modern window vertical casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_window_romanesque",
+      "category": "Romanesque",
+      "material": "Oak",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "romanesque window round arch casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:oak_wine_rack",
+      "category": "Cellar",
+      "material": "Oak",
+      "finish": "Polished",
+      "form": "Wine Rack",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cellar bottles vintner rack winerack",
+        "glazed glass bronze hinged doors angled presentation shelf light strip switch",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:silver_spotlight",
+      "category": "Modern",
+      "material": "Silver",
+      "finish": "Polished",
+      "form": "Spotlight",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "ceiling spot light downlight recessed flush lamp 12cm 20 degree beam",
+        "lighting down lighter rim silver"
+      ]
+    },
+    {
+      "id": "oikos:walnut_alum_tawed_bookshelf",
+      "category": "Library",
+      "material": "Walnut",
+      "finish": "Alum Tawed",
+      "form": "Bookshelf",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bookcase library shelves",
+        "wood timber",
+        "white pale parchment"
+      ]
+    },
+    {
+      "id": "oikos:walnut_alum_tawed_bookshelf_door",
+      "category": "Library",
+      "material": "Walnut",
+      "finish": "Alum Tawed",
+      "form": "Hidden Bookshelf Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "secret hidden passage bookcase library door",
+        "wood timber",
+        "white pale parchment"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_georgian_block",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_georgian_layer",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_georgian_stairs",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_gothic_block",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_gothic_layer",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_gothic_stairs",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_modern_block",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_modern_layer",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_basketweave_modern_stairs",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Basketweave",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "oak walnut weave",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_blinds",
+      "category": "Window Treatments",
+      "material": "Walnut",
+      "finish": "Slatted",
+      "form": "Blinds",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "shutters slats window venetian shade",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_block",
+      "category": "Flooring",
+      "material": "Walnut",
+      "finish": "Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_georgian_block",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_georgian_layer",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_georgian_stairs",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_gothic_block",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_gothic_layer",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_gothic_stairs",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_layer",
+      "category": "Flooring",
+      "material": "Walnut",
+      "finish": "Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_modern_block",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_modern_layer",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_modern_stairs",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_floorboards_stairs",
+      "category": "Flooring",
+      "material": "Walnut",
+      "finish": "Floorboards",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "boards planks",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_alcove",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_arch",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_arch_layer",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_bedside_table",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_cabinet",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_chair",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_coffered_ceiling",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_cornice",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_dressing_table",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_four_poster_bed",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_mirror",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_panel_door",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_panelling",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_sofa",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "chesterfield",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_surround",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_table",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_georgian_wall",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Turned",
+      "form": "Wall",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "wall baluster balustrade gallery balusters pier coping stair rail",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_glazed_cabinet",
+      "category": "Cabinetry",
+      "material": "Walnut",
+      "finish": "Glazed",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber",
+        "glass vitrine"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_alcove",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_arch",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_arch_layer",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_bedside_table",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_cabinet",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_chair",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_coffered_ceiling",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_cornice",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_dressing_table",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_four_poster_bed",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_mirror",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_panel_door",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_panelling",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_sofa",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_surround",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Carved",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_gothic_table",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_block",
+      "category": "Flooring",
+      "material": "Walnut",
+      "finish": "Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_georgian_block",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_georgian_layer",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_georgian_stairs",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_gothic_block",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_gothic_layer",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_gothic_stairs",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_layer",
+      "category": "Flooring",
+      "material": "Walnut",
+      "finish": "Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_modern_block",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_modern_layer",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_modern_stairs",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_herringbone_stairs",
+      "category": "Flooring",
+      "material": "Walnut",
+      "finish": "Herringbone",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_klismos_chair",
+      "category": "Greek",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "classical"
+      ]
+    },
+    {
+      "id": "oikos:walnut_leather_bookshelf",
+      "category": "Library",
+      "material": "Walnut",
+      "finish": "Leather",
+      "form": "Bookshelf",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bookcase library shelves",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_leather_bookshelf_door",
+      "category": "Library",
+      "material": "Walnut",
+      "finish": "Leather",
+      "form": "Hidden Bookshelf Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "secret hidden passage bookcase library door",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_alcove",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Alcove",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "niche recess display",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_arch",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Arch",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_arch_layer",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Arch Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "archway opening doorway vertical layer thin profile expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_bedside_table",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Bedside Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "nightstand bedroom night stand",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_cabinet",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Cabinet",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cupboard wardrobe display kitchen",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_coffered_ceiling",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Coffered Ceiling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "coffer soffit ceiling layer layers thin expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_cornice",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Cornice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "crown moulding molding trim",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_dressing_table",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Dressing Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "vanity dresser console bedroom",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_four_poster_bed",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Silk",
+      "form": "Four Poster Bed",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "bedroom canopy bedding linen",
+        "wood timber",
+        "double bed canopy duvet linen",
+        "sage blue wine charcoal blush ochre",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_mirror",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Silver Gloss",
+      "form": "Mirror",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "silver reflective looking glass frame",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_panel_door",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Panel Door",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "doorway entrance hinged double leaf archway panelled paneled",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_panelling",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Panelling",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "paneling wainscot wainscoting dado wall panel",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_sofa",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Silk",
+      "form": "Sofa",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "couch settee seating armchair upholstery living room sectional modular",
+        "wood timber",
+        "shot silk duck egg burgundy ivory white light grey dark blue moss"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_surround",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Surround",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "fireplace mantel mantle jamb hearth",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_modern_table",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Table",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "dining coffee low desk",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_block",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_georgian_block",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_georgian_layer",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_georgian_stairs",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_gothic_block",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_gothic_layer",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_gothic_stairs",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_layer",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_layer_vertical",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Vertical Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "wall expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_modern_block",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Block",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "full cube",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_modern_layer",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Layer",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "horizontal slab expandable",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_modern_stairs",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Inlaid Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber",
+        "inlay border trim marquetry",
+        "parquet floor flooring"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_slice_vertical",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Vertical Slice",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "corner filler expandable",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_stairs",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "steps stair",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_stairs_shallow_bottom",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Shallow Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "stair steps shallow lower",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_stairs_shallow_top",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Shallow Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "stair steps shallow upper",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_polished_stairs_spiral_large",
+      "category": "Joinery",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Spiral Stairs",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "spiral stairs staircase winding stairwell steps helical large",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_shell_chair",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Bentwood",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "eames plywood"
+      ]
+    },
+    {
+      "id": "oikos:walnut_thronos_chair",
+      "category": "Greek",
+      "material": "Walnut",
+      "finish": "Gilt",
+      "form": "Chair",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "seat seating dining",
+        "wood timber",
+        "throne classical meander gold"
+      ]
+    },
+    {
+      "id": "oikos:walnut_window_byzantine",
+      "category": "Byzantine",
+      "material": "Walnut",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "byzantine window sun fan fanlight arch bronze casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_window_french_georgian",
+      "category": "Georgian",
+      "material": "Walnut",
+      "finish": "Glazed",
+      "form": "French Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "window French Georgian fanlight sash casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_window_gothic",
+      "category": "Gothic",
+      "material": "Walnut",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "window pointed lancet tracery leaded light glass casement sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_window_modern",
+      "category": "Modern",
+      "material": "Walnut",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "modern window vertical casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_window_romanesque",
+      "category": "Romanesque",
+      "material": "Walnut",
+      "finish": "Glazed",
+      "form": "Window",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "romanesque window round arch casement glass sill two way mirror",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:walnut_wine_rack",
+      "category": "Cellar",
+      "material": "Walnut",
+      "finish": "Polished",
+      "form": "Wine Rack",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "cellar bottles vintner rack winerack",
+        "glazed glass bronze hinged doors angled presentation shelf light strip switch",
+        "wood timber"
+      ]
+    },
+    {
+      "id": "oikos:white_spotlight",
+      "category": "Modern",
+      "material": "Metal",
+      "finish": "Gloss White",
+      "form": "Spotlight",
+      "searchTerms": [
+        "erydon",
+        "oikos",
+        "ceiling spot light downlight recessed flush lamp 12cm 20 degree beam",
+        "lighting down lighter rim white"
+      ]
+    }
+  ]
+}

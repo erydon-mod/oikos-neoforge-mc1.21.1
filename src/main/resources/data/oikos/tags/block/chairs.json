@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_klismos_chair",
+    "oikos:oak_klismos_chair",
+    "oikos:ebony_klismos_chair",
+    "oikos:walnut_thronos_chair",
+    "oikos:oak_thronos_chair",
+    "oikos:ebony_thronos_chair",
+    "oikos:walnut_georgian_chair",
+    "oikos:oak_georgian_chair",
+    "oikos:ebony_georgian_chair",
+    "oikos:walnut_gothic_chair",
+    "oikos:oak_gothic_chair",
+    "oikos:ebony_gothic_chair",
+    "oikos:walnut_shell_chair",
+    "oikos:oak_shell_chair",
+    "oikos:ebony_shell_chair"
+  ]
+}

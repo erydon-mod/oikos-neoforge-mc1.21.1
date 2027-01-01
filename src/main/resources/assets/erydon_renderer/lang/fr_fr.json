@@ -1,0 +1,11 @@
+{
+  "erydon_renderer.title": "ERYDON requiert un moteur de rendu Forgified Fabric API",
+  "erydon_renderer.impact": "Ces détails peuvent manquer ou être simplifiés — %s.",
+  "erydon_renderer.sodium": "Utilisez une version de Sodium compatible avec la Fabric Rendering API pour 1.21.1 ou retirez Sodium et ses extensions pour utiliser Indigo. Relancez Minecraft.",
+  "erydon_renderer.fabric": "Rétablissez Forgified Fabric API 0.116.15 pour 1.21.1, activez Indigo et désactivez les moteurs incompatibles. Relancez Minecraft.",
+  "erydon_renderer.erydon": "maçonnerie, corniches, fenêtres et vitrages",
+  "erydon_renderer.themelios": "incrustations et pierres raccordées",
+  "erydon_renderer.daedalon": "sculptures et lanternes",
+  "erydon_renderer.oikos": "raccords des étagères, verre et portes secrètes",
+  "erydon_renderer.botanikos": "pelouses et haies"
+}

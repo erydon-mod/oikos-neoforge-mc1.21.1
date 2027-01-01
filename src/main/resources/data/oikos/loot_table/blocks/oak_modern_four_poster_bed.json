@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "oikos:oak_modern_four_poster_bed",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "oikos:oak_modern_four_poster_bed",
+              "properties": {
+                "part": "head",
+                "section": "0"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

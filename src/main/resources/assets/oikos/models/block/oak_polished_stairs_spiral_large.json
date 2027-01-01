@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/spiral/flight",
+  "textures": {
+    "wood": "oikos:block/oak/0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:georgian_light_switch",
+    "oikos:gothic_light_switch",
+    "oikos:modern_light_switch"
+  ]
+}

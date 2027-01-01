@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_modern_sofa",
+    "oikos:oak_modern_sofa",
+    "oikos:ebony_modern_sofa",
+    "oikos:walnut_georgian_sofa",
+    "oikos:oak_georgian_sofa",
+    "oikos:ebony_georgian_sofa",
+    "oikos:walnut_gothic_sofa",
+    "oikos:oak_gothic_sofa",
+    "oikos:ebony_gothic_sofa"
+  ]
+}

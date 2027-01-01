@@ -1,0 +1,7 @@
+{
+  "parent": "oikos:block/coffers/modern_flush",
+  "textures": {
+    "wood": "oikos:block/ebony/0",
+    "inlay": "oikos:block/oak/0"
+  }
+}

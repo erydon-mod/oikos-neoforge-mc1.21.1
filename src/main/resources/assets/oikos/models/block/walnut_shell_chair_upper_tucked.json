@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/shell_chair_upper_tucked",
+  "textures": {
+    "wood": "oikos:block/walnut/0"
+  }
+}

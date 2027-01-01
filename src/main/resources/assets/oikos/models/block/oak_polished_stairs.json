@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "oikos:block/oak/0",
+    "top": "oikos:block/oak/0",
+    "side": "oikos:block/oak/0"
+  }
+}

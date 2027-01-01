@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/modern_table_low",
+  "textures": {
+    "wood": "oikos:block/ebony/0"
+  }
+}

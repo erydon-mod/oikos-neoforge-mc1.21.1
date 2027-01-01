@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "oikos:block/ebony_window_byzantine",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "oikos:block/ebony_window_byzantine",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "oikos:block/ebony_window_byzantine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "oikos:block/ebony_window_byzantine",
+      "y": 270
+    }
+  }
+}

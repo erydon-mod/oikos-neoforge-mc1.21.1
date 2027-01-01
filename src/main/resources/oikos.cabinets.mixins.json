@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.oliver.oikos.mixin.cabinet",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.oliver.oikos.OikosMixinPlugin",
+  "mixins": ["SinkPaletteMixin", "SinkStructureMixin", "DebugStickItemMixin", "ServerWorldDoorMixin", "PanellingItemMixin", "SpiralStairCollisionIteratorMixin"],
+  "injectors": {"defaultRequire": 1}
+}

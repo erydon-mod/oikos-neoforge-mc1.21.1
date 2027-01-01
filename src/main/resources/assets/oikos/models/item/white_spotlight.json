@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/white_spotlight",
+  "display": {
+    "gui": {
+      "rotation": [
+        -52,
+        225,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

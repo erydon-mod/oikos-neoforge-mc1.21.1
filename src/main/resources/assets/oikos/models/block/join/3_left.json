@@ -1,0 +1,92 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "b5": "oikos:block/leather/5",
+    "b9": "oikos:block/leather/9",
+    "particle": "oikos:block/leather/5"
+  },
+  "elements": [
+    {
+      "from": [
+        15.25,
+        8.25,
+        0.5
+      ],
+      "to": [
+        16.0,
+        14.75,
+        6.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#b9",
+          "uv": [
+            12.875,
+            0.0,
+            13.75,
+            6.5
+          ]
+        },
+        "up": {
+          "texture": "#b9",
+          "uv": [
+            12.0,
+            8.0,
+            12.875,
+            13.5
+          ]
+        },
+        "west": {
+          "texture": "#b9",
+          "uv": [
+            4.0,
+            8.0,
+            9.5,
+            14.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        15.25,
+        0.75,
+        2.0
+      ],
+      "to": [
+        16.0,
+        6.5,
+        6.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#b5",
+          "uv": [
+            12.625,
+            0.0,
+            13.25,
+            5.75
+          ]
+        },
+        "up": {
+          "texture": "#b5",
+          "uv": [
+            12.0,
+            8.0,
+            12.625,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#b5",
+          "uv": [
+            4.0,
+            8.0,
+            8.0,
+            13.75
+          ]
+        }
+      }
+    }
+  ]
+}

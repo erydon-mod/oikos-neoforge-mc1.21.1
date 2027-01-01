@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "oikos:block/ebony/0",
+    "top": "oikos:block/ebony/0",
+    "side": "oikos:block/ebony/0"
+  }
+}

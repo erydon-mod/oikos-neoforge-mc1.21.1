@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/ebony_window_gothic",
+  "display": {
+    "gui": {
+      "rotation": [
+        12,
+        201,
+        0
+      ],
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "facing=north,open=true,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=true,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=true,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=true,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=true,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=true,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=false,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=false,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=false,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=false,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=false,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=north,open=false,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 0
+    },
+    "facing=east,open=true,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=true,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=true,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=true,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=true,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=true,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=false,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=false,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=false,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=false,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=false,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=east,open=false,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 90
+    },
+    "facing=south,open=true,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=true,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=true,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=true,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=true,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=true,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=false,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=false,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=false,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=false,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=false,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=south,open=false,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 180
+    },
+    "facing=west,open=true,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=true,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=true,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=true,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=true,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=true,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=false,offset=centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=false,offset=front": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=false,offset=back": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=false,offset=arch": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=false,offset=reveal": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    },
+    "facing=west,open=false,offset=arch_centre": {
+      "model": "oikos:block/walnut_gothic_panel_door",
+      "y": 270
+    }
+  }
+}

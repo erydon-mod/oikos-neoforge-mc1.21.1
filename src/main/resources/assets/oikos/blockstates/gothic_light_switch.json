@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "oikos:block/gothic_light_switch",
+      "y": 0
+    },
+    "facing=east,powered=false": {
+      "model": "oikos:block/gothic_light_switch",
+      "y": 90
+    },
+    "facing=south,powered=false": {
+      "model": "oikos:block/gothic_light_switch",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "oikos:block/gothic_light_switch",
+      "y": 270
+    },
+    "facing=north,powered=true": {
+      "model": "oikos:block/gothic_light_switch_pressed",
+      "y": 0
+    },
+    "facing=east,powered=true": {
+      "model": "oikos:block/gothic_light_switch_pressed",
+      "y": 90
+    },
+    "facing=south,powered=true": {
+      "model": "oikos:block/gothic_light_switch_pressed",
+      "y": 180
+    },
+    "facing=west,powered=true": {
+      "model": "oikos:block/gothic_light_switch_pressed",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/georgian_chair_lower",
+  "textures": {
+    "wood": "oikos:block/walnut/0"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "facing=north,layers=1": {
+      "model": "oikos:block/oak_polished_layer_vertical",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=1": {
+      "model": "oikos:block/oak_polished_layer_vertical",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=1": {
+      "model": "oikos:block/oak_polished_layer_vertical",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=1": {
+      "model": "oikos:block/oak_polished_layer_vertical",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=2": {
+      "model": "oikos:block/oak_polished_layer_vertical_2",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=2": {
+      "model": "oikos:block/oak_polished_layer_vertical_2",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=2": {
+      "model": "oikos:block/oak_polished_layer_vertical_2",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=2": {
+      "model": "oikos:block/oak_polished_layer_vertical_2",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=3": {
+      "model": "oikos:block/oak_polished_layer_vertical_3",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=3": {
+      "model": "oikos:block/oak_polished_layer_vertical_3",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=3": {
+      "model": "oikos:block/oak_polished_layer_vertical_3",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=3": {
+      "model": "oikos:block/oak_polished_layer_vertical_3",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=4": {
+      "model": "oikos:block/oak_polished_layer_vertical_4",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=4": {
+      "model": "oikos:block/oak_polished_layer_vertical_4",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=4": {
+      "model": "oikos:block/oak_polished_layer_vertical_4",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=4": {
+      "model": "oikos:block/oak_polished_layer_vertical_4",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=5": {
+      "model": "oikos:block/oak_polished_layer_vertical_5",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=5": {
+      "model": "oikos:block/oak_polished_layer_vertical_5",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=5": {
+      "model": "oikos:block/oak_polished_layer_vertical_5",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=5": {
+      "model": "oikos:block/oak_polished_layer_vertical_5",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=6": {
+      "model": "oikos:block/oak_polished_layer_vertical_6",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=6": {
+      "model": "oikos:block/oak_polished_layer_vertical_6",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=6": {
+      "model": "oikos:block/oak_polished_layer_vertical_6",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=6": {
+      "model": "oikos:block/oak_polished_layer_vertical_6",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=7": {
+      "model": "oikos:block/oak_polished_layer_vertical_7",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=7": {
+      "model": "oikos:block/oak_polished_layer_vertical_7",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=7": {
+      "model": "oikos:block/oak_polished_layer_vertical_7",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=7": {
+      "model": "oikos:block/oak_polished_layer_vertical_7",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=north,layers=8": {
+      "model": "oikos:block/oak_polished_layer_vertical_8",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=east,layers=8": {
+      "model": "oikos:block/oak_polished_layer_vertical_8",
+      "y": 90,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=south,layers=8": {
+      "model": "oikos:block/oak_polished_layer_vertical_8",
+      "y": 180,
+      "x": 0,
+      "uvlock": true
+    },
+    "facing=west,layers=8": {
+      "model": "oikos:block/oak_polished_layer_vertical_8",
+      "y": 270,
+      "x": 0,
+      "uvlock": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:modern_shower_cubicle",
+    "oikos:modern_bath",
+    "oikos:modern_sink",
+    "oikos:modern_toilet",
+    "oikos:modern_bidet",
+    "oikos:georgian_shower_cubicle",
+    "oikos:georgian_bath",
+    "oikos:georgian_sink",
+    "oikos:georgian_toilet",
+    "oikos:georgian_bidet",
+    "oikos:gothic_shower_cubicle",
+    "oikos:gothic_bath",
+    "oikos:gothic_sink",
+    "oikos:gothic_toilet",
+    "oikos:gothic_bidet"
+  ]
+}

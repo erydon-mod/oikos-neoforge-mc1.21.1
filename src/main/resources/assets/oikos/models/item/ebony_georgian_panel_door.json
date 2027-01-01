@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/ebony_georgian_panel_door",
+  "display": {
+    "gui": {
+      "rotation": [
+        12,
+        205,
+        0
+      ],
+      "scale": [
+        0.53,
+        0.9,
+        0.8
+      ]
+    }
+  }
+}

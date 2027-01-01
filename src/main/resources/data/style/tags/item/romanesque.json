@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:walnut_window_romanesque",
+    "oikos:oak_window_romanesque",
+    "oikos:ebony_window_romanesque"
+  ]
+}

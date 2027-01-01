@@ -1,0 +1,22 @@
+{
+  "parent": "oikos:block/georgian_light_switch",
+  "display": {
+    "gui": {
+      "rotation": [
+        9,
+        166,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^oikos$",
+        "path": "^block/(((walnut|oak|ebony)(_(herringbone|floorboards))?|basketweave|inlay/(oak|walnut|ebony)_(georgian|gothic|modern)|leather|alum_tawed)/[0-9]+|door_pull|wine/(palette|glass)|cabinet/(palette|brass)|chair/gilt|bathroom/palette|light/diffuser(_lit)?|lights/[a-z_]+)_(n|s)$"
+      }
+    }
+  ]
+}

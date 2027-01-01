@@ -1,0 +1,17 @@
+{
+  "parent": "oikos:block/oak_georgian_surround",
+  "display": {
+    "gui": {
+      "rotation": [
+        15,
+        205,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    }
+  }
+}

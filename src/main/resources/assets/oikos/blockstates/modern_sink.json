@@ -1,0 +1,132 @@
+{
+  "variants": {
+    "facing=north,large=false,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_on",
+      "y": 0
+    },
+    "facing=north,large=false,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_on",
+      "y": 0
+    },
+    "facing=north,large=true,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_on",
+      "y": 0
+    },
+    "facing=north,large=true,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_on",
+      "y": 0
+    },
+    "facing=north,large=false,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_off",
+      "y": 0
+    },
+    "facing=north,large=false,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_off",
+      "y": 0
+    },
+    "facing=north,large=true,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_off",
+      "y": 0
+    },
+    "facing=north,large=true,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_off",
+      "y": 0
+    },
+    "facing=east,large=false,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_on",
+      "y": 90
+    },
+    "facing=east,large=false,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_on",
+      "y": 90
+    },
+    "facing=east,large=true,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_on",
+      "y": 90
+    },
+    "facing=east,large=true,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_on",
+      "y": 90
+    },
+    "facing=east,large=false,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_off",
+      "y": 90
+    },
+    "facing=east,large=false,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_off",
+      "y": 90
+    },
+    "facing=east,large=true,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_off",
+      "y": 90
+    },
+    "facing=east,large=true,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_off",
+      "y": 90
+    },
+    "facing=south,large=false,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_on",
+      "y": 180
+    },
+    "facing=south,large=false,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_on",
+      "y": 180
+    },
+    "facing=south,large=true,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_on",
+      "y": 180
+    },
+    "facing=south,large=true,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_on",
+      "y": 180
+    },
+    "facing=south,large=false,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_off",
+      "y": 180
+    },
+    "facing=south,large=false,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_off",
+      "y": 180
+    },
+    "facing=south,large=true,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_off",
+      "y": 180
+    },
+    "facing=south,large=true,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_off",
+      "y": 180
+    },
+    "facing=west,large=false,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_on",
+      "y": 270
+    },
+    "facing=west,large=false,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_on",
+      "y": 270
+    },
+    "facing=west,large=true,on=true,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_on",
+      "y": 270
+    },
+    "facing=west,large=true,on=true,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_on",
+      "y": 270
+    },
+    "facing=west,large=false,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_off",
+      "y": 270
+    },
+    "facing=west,large=false,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_counter_off",
+      "y": 270
+    },
+    "facing=west,large=true,on=false,pedestal=true": {
+      "model": "oikos:block/bathroom/ceramic_large_off",
+      "y": 270
+    },
+    "facing=west,large=true,on=false,pedestal=false": {
+      "model": "oikos:block/bathroom/ceramic_large_counter_off",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "layers=1,top=false": {
+      "model": "oikos:block/oak_floorboards_layer",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=1,top=true": {
+      "model": "oikos:block/oak_floorboards_layer",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=2,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_2",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=2,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_2",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=3,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_3",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=3,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_3",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=4,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_4",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=4,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_4",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=5,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_5",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=5,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_5",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=6,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_6",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=6,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_6",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=7,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_7",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=7,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_7",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    },
+    "layers=8,top=false": {
+      "model": "oikos:block/oak_floorboards_layer_8",
+      "y": 0,
+      "x": 0,
+      "uvlock": true
+    },
+    "layers=8,top=true": {
+      "model": "oikos:block/oak_floorboards_layer_8",
+      "y": 0,
+      "x": 180,
+      "uvlock": true
+    }
+  }
+}

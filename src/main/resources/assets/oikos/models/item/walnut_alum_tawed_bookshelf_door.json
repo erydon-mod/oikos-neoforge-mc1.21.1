@@ -1,0 +1,6 @@
+{
+  "parent": "oikos:block/alum_tawed_bookshelf_door_inventory",
+  "textures": {
+    "wood": "oikos:block/walnut/0"
+  }
+}

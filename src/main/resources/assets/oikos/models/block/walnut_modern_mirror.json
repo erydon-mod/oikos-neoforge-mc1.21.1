@@ -1,0 +1,74 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "wood": "oikos:block/walnut/0",
+    "particle": "#wood",
+    "silver": "oikos:block/bedroom/silver"
+  },
+  "elements": [
+    {
+      "from": [
+        0.5,
+        0.5,
+        15.5
+      ],
+      "to": [
+        15.5,
+        15.5,
+        16.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        2.0,
+        15.25
+      ],
+      "to": [
+        14.0,
+        14.0,
+        15.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#silver"
+        },
+        "east": {
+          "texture": "#silver"
+        },
+        "south": {
+          "texture": "#silver"
+        },
+        "west": {
+          "texture": "#silver"
+        },
+        "up": {
+          "texture": "#silver"
+        },
+        "down": {
+          "texture": "#silver"
+        }
+      }
+    }
+  ]
+}

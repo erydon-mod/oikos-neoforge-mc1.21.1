@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oikos:ebony_georgian_bedside_table",
+    "oikos:ebony_gothic_bedside_table",
+    "oikos:ebony_modern_bedside_table",
+    "oikos:oak_georgian_bedside_table",
+    "oikos:oak_gothic_bedside_table",
+    "oikos:oak_modern_bedside_table",
+    "oikos:walnut_georgian_bedside_table",
+    "oikos:walnut_gothic_bedside_table",
+    "oikos:walnut_modern_bedside_table"
+  ]
+}

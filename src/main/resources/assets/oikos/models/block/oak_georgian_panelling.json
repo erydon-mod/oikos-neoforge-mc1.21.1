@@ -1,0 +1,7 @@
+{
+  "parent": "oikos:block/panelling/georgian",
+  "textures": {
+    "wood": "oikos:block/oak/0",
+    "inlay": "oikos:block/walnut/0"
+  }
+}
