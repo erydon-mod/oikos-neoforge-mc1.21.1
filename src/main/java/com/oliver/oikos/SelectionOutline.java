@@ -37,13 +37,22 @@ final class SelectionOutline extends ArrayVoxelShape {
 
     // Lamp poses are built once during registration. Adjacent mount positions
     // share the occupancy grid. The original shape remains the click target.
-    static VoxelShape lamp(VoxelShape source) {
+    static VoxelShape lamp(VoxelShape source, boolean recessed) {
         var boxes = source.toAabbs();
         if (boxes.size() <= 50) return source;
         var b = source.bounds();
-        for (int n : new int[]{20, 16, 12, 10, 8, 6, 4, 3}) {
-            var cells = new BitSetDiscreteVoxelShape(n, n, n);
+        for (int n : new int[]{20, 16, 12, 10, 8, 6, 4, 3, 2, 1}) {
             double[][] axes = {axis(b.minX, b.maxX, n), axis(b.minY, b.maxY, n), axis(b.minZ, b.maxZ, n)};
+            if (recessed) {
+                // Keep the three steps of the coffer rim as grid boundaries.
+                // A coarse cell must never widen a pendant stay into the wood.
+                double step = CofferedCeilingBlock.RECESS / 3;
+                axes[1] = split(axes[1], b.maxY - step, b.maxY - 2*step, b.maxY - 3*step);
+                for (int i : new int[]{0, 2}) {
+                    axes[i] = split(axes[i], 1.5/16, 2./16, 2.5/16, 13.5/16, 14./16, 14.5/16);
+                }
+            }
+            var cells = new BitSetDiscreteVoxelShape(axes[0].length - 1, axes[1].length - 1, axes[2].length - 1);
             for (var box : boxes) {
                 int x0 = floor(axes[0], box.minX), x1 = ceil(axes[0], box.maxX);
                 int y0 = floor(axes[1], box.minY), y1 = ceil(axes[1], box.maxY);
@@ -55,7 +64,13 @@ final class SelectionOutline extends ArrayVoxelShape {
             var result = new SelectionOutline(cells, axes, source);
             if (result.toAabbs().size() <= 50) return result;
         }
-        throw new AssertionError("A 3 by 3 by 3 grid has at most 27 boxes");
+        throw new AssertionError("Lamp outline exceeds the box budget");
+    }
+
+    private static double[] split(double[] axis, double... planes) {
+        return java.util.stream.DoubleStream.concat(Arrays.stream(axis),
+                Arrays.stream(planes).filter(v -> v > axis[0] && v < axis[axis.length-1]))
+                .sorted().distinct().toArray();
     }
 
     private static double[] axis(double min, double max, int n) {

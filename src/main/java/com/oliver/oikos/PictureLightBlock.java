@@ -619,7 +619,7 @@ public class PictureLightBlock extends FurnitureBlock {
             while (pieces.size() > 1) {
                 pieces.add(Shapes.joinUnoptimized(pieces.remove(), pieces.remove(), BooleanOp.OR));
             }
-            shape = SelectionOutline.lamp(pieces.remove());
+            shape = SelectionOutline.lamp(pieces.remove(), rise > 0);
         }
 
         private void stays(int count, double phase, double topRadius, double radius, double top, double bottom) {
