@@ -19,7 +19,6 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
-import java.util.Arrays;
 import java.util.zip.GZIPInputStream;
 
 /** One quarter turn per pivot. Only the highest pivot carries the landing. */
@@ -90,28 +89,27 @@ public final class SpiralStairBlock extends FurnitureBlock {
         return state.getValue(FACING).get2DDataValue() + (state.getValue(CAP) ? 4 : 0);
     }
 
-    // ERYDON's interaction grid includes the visible sides of each tread.
-    // Collision uses the same separate walkable plates and rounded shaft
-    // as the stone stair. All finishes share the eight pairs of shapes.
+    // Retain the detailed tread sides for picking. The collision and wireframe
+    // grids are fitted offline and shared by all timber finishes.
     private static final class Shapes {
         private static final VoxelShape[] COLLISION = new VoxelShape[8], OUTLINE = new VoxelShape[8];
-        private record Parts(double[][] collision, double[][] top, double[][] flight, double[][] capped) {}
+        private record Parts(double[][] flight, double[][] capped) {}
         static {
             String path = "/assets/oikos/spiral/shapes.json.gz";
             try (var stream = Shapes.class.getResourceAsStream(path)) {
                 if (stream == null) throw new IOException("Missing " + path);
                 try (var reader = new InputStreamReader(new GZIPInputStream(stream), StandardCharsets.UTF_8)) {
                     var parts = new Gson().fromJson(reader, Parts.class);
-                    var capped = Arrays.copyOf(parts.collision, parts.collision.length + parts.top.length);
-                    System.arraycopy(parts.top, 0, capped, parts.collision.length, parts.top.length);
                     for (var facing : Direction.Plane.HORIZONTAL) {
                         int i = facing.get2DDataValue();
                         // The unrotated ERYDON model is the west-facing state.
                         var front = facing.getCounterClockWise();
-                        COLLISION[i] = JoineryLayout.grid(parts.collision, front);
-                        COLLISION[i+4] = JoineryLayout.grid(capped, front);
-                        OUTLINE[i] = JoineryLayout.grid(parts.flight, front);
-                        OUTLINE[i+4] = JoineryLayout.grid(parts.capped, front);
+                        COLLISION[i] = JoineryLayout.grid(InteractionBoxes.stair("flight"), front);
+                        COLLISION[i+4] = JoineryLayout.grid(InteractionBoxes.stair("landing"), front);
+                        OUTLINE[i] = JoineryLayout.grid(InteractionBoxes.stair("outline"), front,
+                                JoineryLayout.grid(parts.flight, front));
+                        OUTLINE[i+4] = JoineryLayout.grid(InteractionBoxes.stair("upper"), front,
+                                JoineryLayout.grid(parts.capped, front));
                     }
                 }
             } catch (IOException e) {

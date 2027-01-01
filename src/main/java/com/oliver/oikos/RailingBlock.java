@@ -329,10 +329,33 @@ public final class RailingBlock extends Block implements SimpleWaterloggedBlock 
     // artwork changes on stacking, but not the usable width of a span.
     private static final Cache<Shape, VoxelShape> SHAPES = CacheBuilder.newBuilder().maximumSize(512).build();
     private record Shape(int arms, long slopes, long obliques, int base, boolean pier, int columns, int extensions, boolean timber) {
+        private static final int MAX_BOXES = 50;
+        private static final int[] STRIDES = {1, 2, 3, 4, 5, 10};
+
         VoxelShape build() {
+            // Count merged boxes only on cache misses. A busy junction can
+            // split into many more boxes than the slices used to build it.
+            for (int stride : STRIDES) {
+                var shape = build(stride, 0, 1, false);
+                if (shape.toAabbs().size() <= MAX_BOXES) return shape;
+            }
+            // A mix of different grades can fragment even one slice per arm.
+            // Keep that horizontal footprint and its full vertical extent.
+            // All rectangles touch the centre, giving one contiguous interval
+            // per horizontal strip (at most 33 strips for 16 arms and a post).
+            int low = 0, high = 0;
+            for (int bits = arms; bits != 0; bits &= bits - 1) {
+                int rise = grade(slopes, obliques, Integer.numberOfTrailingZeros(bits));
+                low = Math.min(low, rise);
+                high = Math.max(high, rise);
+            }
+            return build(10, low / 16., 1 + high / 16., true);
+        }
+
+        private VoxelShape build(int stride, double minY, double maxY, boolean flat) {
             double radius = (timber ? pier ? 5.86867 : 4 : pier ? 1.75 : .75)/16;
             double width = (timber ? 3.25 : .875)/16;
-            var result = Shapes.box(.5-radius, 0, .5-radius, .5+radius, 1, .5+radius);
+            var result = Shapes.box(.5-radius, minY, .5-radius, .5+radius, maxY, .5+radius);
             for (int bits = arms; bits != 0; bits &= bits - 1) {
                 int arm = Integer.numberOfTrailingZeros(bits);
                 int rise = grade(slopes, obliques, arm);
@@ -342,10 +365,16 @@ public final class RailingBlock extends Block implements SimpleWaterloggedBlock 
                 double y = rise / (16.0 * steps);
                 double rx = arm >= 4 || x == 0 ? width : 0;
                 double rz = arm >= 4 || z == 0 ? width : 0;
-                for (int i = 0; i < steps; i++) {
-                    double u = .5 + i*x, v = .5 + i*z;
-                    var slice = Shapes.box(Math.min(u, u+x)-rx, i*y + Math.min(0,y), Math.min(v, v+z)-rz,
-                            Math.max(u, u+x)+rx, 1+i*y + Math.max(0,y), Math.max(v, v+z)+rz);
+                // Merge adjacent slices along each arm without moving either
+                // endpoint, the central post or the seat of the junction.
+                for (int i = 0; i < steps; i += stride) {
+                    int last = Math.min(i + stride, steps) - 1;
+                    double x0 = .5 + i*x, x1 = .5 + last*x + x;
+                    double z0 = .5 + i*z, z1 = .5 + last*z + z;
+                    double bottom = flat ? minY : (y < 0 ? last : i)*y + Math.min(0,y);
+                    double top = flat ? maxY : 1 + (y < 0 ? i : last)*y + Math.max(0,y);
+                    var slice = Shapes.box(Math.min(x0, x1)-rx, bottom, Math.min(z0, z1)-rz,
+                            Math.max(x0, x1)+rx, top, Math.max(z0, z1)+rz);
                     result = Shapes.joinUnoptimized(result, slice, BooleanOp.OR);
                 }
             }

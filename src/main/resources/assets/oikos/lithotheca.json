@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "modId": "oikos",
-  "modVersion": "1.0.69",
+  "modVersion": "1.0.70",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "entries": [

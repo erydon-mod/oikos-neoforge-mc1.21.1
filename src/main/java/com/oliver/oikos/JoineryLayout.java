@@ -25,11 +25,14 @@ final class JoineryLayout {
 
     private static final Map<String, JoineryLayout> LAYOUTS = load();
     private final Design design;
+    private final String key;
     private final AtomicReferenceArray<VoxelShape> shapes;
 
     private final int[] jambs, reflections;
 
-    private JoineryLayout(Design design, boolean arch) {
+    private JoineryLayout(Design design, String key) {
+        this.key = key;
+        boolean arch = key.endsWith("_arch");
         this.design = design;
         shapes = new AtomicReferenceArray<>(design.sections.length * 8 * (arch ? 8 : 1));
         jambs = new int[design.sections.length];
@@ -69,7 +72,7 @@ final class JoineryLayout {
                 var type = new TypeToken<Map<String, Design>>() {}.getType();
                 Map<String, Design> data = new Gson().fromJson(reader, type);
                 var layouts = new java.util.HashMap<String, JoineryLayout>();
-                data.forEach((key, value) -> layouts.put(key, new JoineryLayout(value, key.endsWith("_arch"))));
+                data.forEach((key, value) -> layouts.put(key, new JoineryLayout(value, key)));
                 return Map.copyOf(layouts);
             }
         } catch (IOException error) {
@@ -110,7 +113,8 @@ final class JoineryLayout {
         if (shape == null) {
             if (depth == 8) {
                 var part = design.sections[section];
-                shape = grid(shadow ? part.shadow : part.collision, front);
+                shape = grid(shadow ? part.shadow :
+                        InteractionBoxes.section(this.key, section, part.collision), front);
             } else {
                 var original = shape(section, front, shadow, 8);
                 shape = original instanceof Grid grid ? grid.atDepth(front, depth) : original;
@@ -123,6 +127,10 @@ final class JoineryLayout {
     // The Georgian crests contain hundreds of thin slices. Populate a single
     // occupancy grid directly, as in ERYDON's AlcoveVoxelShapes.
     static VoxelShape grid(double[][] source, Direction front) {
+        return grid(source, front, null);
+    }
+
+    static VoxelShape grid(double[][] source, Direction front, VoxelShape target) {
         if (source.length == 0) return Shapes.empty();
         double[][] boxes = new double[source.length][];
         int turns = (front.get2DDataValue() - Direction.SOUTH.get2DDataValue()) & 3;
@@ -151,7 +159,7 @@ final class JoineryLayout {
                 for (int y = limits[1]; y < limits[4]; y++)
                     for (int z = limits[2]; z < limits[5]; z++) cells.fill(x, y, z);
         }
-        return new Grid(cells, axes);
+        return target == null ? new Grid(cells, axes) : new SelectionOutline(cells, axes, target);
     }
 
     private static final class Grid extends ArrayVoxelShape {
